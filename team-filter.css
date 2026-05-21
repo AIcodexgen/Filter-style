@@ -1,0 +1,218 @@
+/* ── Reset / Base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #f4f6f9;
+  color: #1a3a5c;
+}
+
+/* ── Hero Banner ──────────────────────────────────────────── */
+.team-hero {
+  position: relative;
+  background: #1a3a5c;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.team-hero__title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 0.04em;
+  position: relative;
+  z-index: 1;
+}
+
+/* decorative circles */
+.team-hero__circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.08;
+  background: #fff;
+}
+.team-hero__circle--left  { width: 340px; height: 340px; left: -80px; top: -60px; }
+.team-hero__circle--right { width: 260px; height: 260px; right: -40px; bottom: -80px; }
+
+/* decorative dot grids */
+.team-hero__dots {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.45) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+.team-hero__dots--tl { top: 16px;  left: 16px; }
+.team-hero__dots--tr { top: 16px;  right: 16px; }
+
+/* ── Filter Strip ─────────────────────────────────────────── */
+.team-filter-strip {
+  width: 100%;
+  background: #fff;
+  border-bottom: 3px solid #1a3a5c;
+  box-shadow: 0 4px 18px rgba(26, 58, 92, 0.10);
+}
+
+.team-filter-strip__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* Label with icon */
+.team-filter-strip__label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1a3a5c;
+  white-space: nowrap;
+}
+
+.team-filter-strip__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #2563a8;
+}
+
+/* Divider between label and select */
+.team-filter-strip__label::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 28px;
+  background: #d0dce8;
+  margin-left: 16px;
+}
+
+/* Select wrapper */
+.team-filter-strip__select-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+  max-width: 420px;
+}
+
+.team-department-only {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #f0f5fa;
+  border: 1.5px solid #c0d0e0;
+  border-radius: 50px;
+  padding: 12px 48px 12px 22px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1a3a5c;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  outline: none;
+}
+
+.team-department-only:hover {
+  border-color: #2563a8;
+  background: #e6eef7;
+}
+
+.team-department-only:focus {
+  border-color: #2563a8;
+  box-shadow: 0 0 0 3px rgba(37, 99, 168, 0.18);
+  background: #fff;
+}
+
+/* Custom chevron arrow */
+.team-filter-strip__chevron {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #2563a8;
+  pointer-events: none;
+}
+
+/* ── Team Grid ────────────────────────────────────────────── */
+.team-grid {
+  max-width: 1200px;
+  margin: 48px auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(26, 58, 92, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(26, 58, 92, 0.14);
+}
+
+.team-card__photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.team-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-card__name {
+  padding: 14px 12px 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a3a5c;
+}
+
+.team-card__dept {
+  padding: 0 12px 14px;
+  font-size: 0.78rem;
+  color: #2563a8;
+  font-weight: 500;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .team-filter-strip__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px 20px;
+  }
+
+  .team-filter-strip__label::after { display: none; }
+
+  .team-filter-strip__select-wrap {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .team-grid {
+    padding: 0 16px;
+    margin: 32px auto;
+  }
+}

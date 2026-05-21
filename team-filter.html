@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Team – Filter</title>
+  <link rel="stylesheet" href="team-filter.css" />
+</head>
+<body>
+
+  <!-- Hero Banner -->
+  <div class="team-hero">
+    <div class="team-hero__dots team-hero__dots--tl"></div>
+    <div class="team-hero__dots team-hero__dots--tr"></div>
+    <div class="team-hero__circle team-hero__circle--left"></div>
+    <div class="team-hero__circle team-hero__circle--right"></div>
+    <h1 class="team-hero__title">Our Team</h1>
+  </div>
+
+  <!-- Full-width filter strip -->
+  <div class="team-filter-strip">
+    <div class="team-filter-strip__inner">
+      <span class="team-filter-strip__label">
+        <svg class="team-filter-strip__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+        </svg>
+        Browse by Department
+      </span>
+
+      <div class="team-filter-strip__select-wrap">
+        <select name="team_department" id="team_department" class="team-department-only">
+          <option value="">All Departments</option>
+          <option value="218">Accounts</option>
+          <option value="220">Business Development Team</option>
+          <option value="216">COO</option>
+          <option value="214">Corporate Law</option>
+          <option value="219">Employment Based Green Cards</option>
+          <option value="222">Family Based Green Cards</option>
+          <option value="225">Family Law</option>
+          <option value="238">Immigration Based Green Cards</option>
+          <option value="217">Non-Immigration Visas</option>
+          <option value="224">Real Estate</option>
+        </select>
+        <svg class="team-filter-strip__chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team grid (placeholder cards) -->
+  <section class="team-grid">
+    <div class="team-card">
+      <div class="team-card__photo-wrap">
+        <img src="https://placehold.co/260x300/e8edf2/1a3a5c?text=Photo" alt="Sandeep Reddy" class="team-card__photo" />
+      </div>
+      <p class="team-card__name">Sandeep Reddy Somireddy</p>
+      <p class="team-card__dept">COO</p>
+    </div>
+    <div class="team-card">
+      <div class="team-card__photo-wrap">
+        <img src="https://placehold.co/260x300/e8edf2/1a3a5c?text=Photo" alt="Hari Krishna" class="team-card__photo" />
+      </div>
+      <p class="team-card__name">Hari Krishna</p>
+      <p class="team-card__dept">Corporate Law</p>
+    </div>
+    <div class="team-card">
+      <div class="team-card__photo-wrap">
+        <img src="https://placehold.co/260x300/e8edf2/1a3a5c?text=Photo" alt="Srikanth Durgam" class="team-card__photo" />
+      </div>
+      <p class="team-card__name">Srikanth Durgam</p>
+      <p class="team-card__dept">Non-Immigration Visas</p>
+    </div>
+    <div class="team-card">
+      <div class="team-card__photo-wrap">
+        <img src="https://placehold.co/260x300/e8edf2/1a3a5c?text=Photo" alt="Hema Bellary" class="team-card__photo" />
+      </div>
+      <p class="team-card__name">Hema Bellary</p>
+      <p class="team-card__dept">Family Law</p>
+    </div>
+    <div class="team-card">
+      <div class="team-card__photo-wrap">
+        <img src="https://placehold.co/260x300/e8edf2/1a3a5c?text=Photo" alt="Smitha Girish" class="team-card__photo" />
+      </div>
+      <p class="team-card__name">Smitha Girish</p>
+      <p class="team-card__dept">Accounts</p>
+    </div>
+  </section>
+
+</body>
+</html>
